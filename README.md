@@ -10,16 +10,11 @@ python3 -m http.server 8000
 
 Then open http://localhost:8000.
 
-## Put it on GitHub Pages
+## Turn on GitHub Pages
 
-From this folder, with the GitHub CLI signed in (replace `OWNER` with your account, for example `yuxt`):
+In the repo, go to Settings > Pages, and deploy from the `main` branch, `/ (root)` folder.
 
-```sh
-gh repo create OWNER/soundshoredistillery.com --public --source=. --push
-gh api -X POST repos/OWNER/soundshoredistillery.com/pages -f 'source[branch]=main' -f 'source[path]=/'
-```
-
-The preview address is `https://OWNER.github.io/soundshoredistillery.com/`. All links are relative, so the site works there and on its own domain.
+The preview address is `https://yuxt.github.io/soundshoredistillery.com/`. All links are relative, so the site works there and on its own domain.
 
 Do not set the custom domain until the preview looks right. Once it is set, GitHub redirects the preview address to the domain, which still points at Wix.
 
@@ -36,7 +31,7 @@ As of December 6, 2026, the domain's nameservers are Wix's (`ns6.wixdns.net`, `n
    | A     | `@`   | `185.199.109.153` |
    | A     | `@`   | `185.199.110.153` |
    | A     | `@`   | `185.199.111.153` |
-   | CNAME | `www` | `OWNER.github.io` |
+   | CNAME | `www` | `yuxt.github.io`   |
 
 3. In the repo, go to Settings > Pages, and set the custom domain to `www.soundshoredistillery.com`.
 4. At the domain's registrar, change the nameservers to the new DNS host.
