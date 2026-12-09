@@ -130,3 +130,4 @@ html.leaving .pg{opacity:0;transition:opacity .35s ease}
 .ig::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,0);transition:background .25s ease}
 .ig:hover::after{background:rgba(0,0,0,.25)}
 .ig:hover img{transform:scale(1.04)}
+.sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
