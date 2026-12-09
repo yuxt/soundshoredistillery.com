@@ -51,6 +51,7 @@ As of December 9, 2026, the domain is registered at Network Solutions (paid thro
 - **Shop:** "Order online" and "Buy now" go to pages that redirect, because the Wix shop was password-locked and goes away with Wix.
 - **Menu:** the cart icon and the "Login" button are left out of the menu, because both depended on Wix accounts.
 - **Mailing list:** the sign-up form opens the visitor's email app, addressed to carly@soundshoredistillery.com, because there is no server to collect sign-ups.
+- **Instagram:** the original's Instagram feed had stopped loading and left a blank section. It now shows the account's 12 latest posts, each linking to the post. The images are stored in `assets/ig`, so the grid won't update by itself.
 - **Redirects:** `/shop`, `/copy-of-home`, `/book-online`, `/terms-old` and the two product pages go to the nearest live page.
 - **Fonts:** Avenir Next LT Pro (Monotype) and Neo Zapeline Sans (Alphabeta) are the site owner's licensed font files, the same ones that were uploaded to Wix. Wix's own library fonts (Avenir 35 Light, Avenir 85 Heavy) are replaced by the closest Avenir Next LT Pro weights.
 

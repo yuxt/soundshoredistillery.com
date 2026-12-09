@@ -124,3 +124,9 @@ html.leaving .pg{opacity:0;transition:opacity .35s ease}
   html.nav-in .pg,.gate{animation:none}
 }
 .gate:focus{outline:0}
+
+/* Instagram posts */
+.ig img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.ig::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,0);transition:background .25s ease}
+.ig:hover::after{background:rgba(0,0,0,.25)}
+.ig:hover img{transform:scale(1.04)}
